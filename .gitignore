@@ -1,0 +1,16 @@
+# ---------- 编译产物 ----------
+exam_system
+exam_system.exe
+build/
+*.o
+*.obj
+*.dSYM/
+*.dSYM
+
+# ---------- 系统文件 ----------
+.DS_Store
+Thumbs.db
+
+# ---------- 编辑器 ----------
+.vscode/
+*.swp
